@@ -1,0 +1,904 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1654" height="1169" viewBox="0 0 1654 1169">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="200" y="150" width="130" height="240" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="180,180 200,180" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="206" y="183.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">RES#</text>
+<text x="195" y="177.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">11</text>
+<circle cx="196" cy="180" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="180,220 200,220" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="206" y="223.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">F/C#</text>
+<text x="195" y="217.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">13</text>
+<polyline points="180,240 200,240" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="206" y="243.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">EFI</text>
+<text x="195" y="237.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">14</text>
+<polyline points="180,260 200,260" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="206" y="263.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">CSYNC</text>
+<text x="195" y="257.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">1</text>
+<polyline points="180,280 200,280" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="206" y="283.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">ASYNC#</text>
+<text x="195" y="277.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">15</text>
+<circle cx="196" cy="280" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="180,310 200,310" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="206" y="313.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">RDY1</text>
+<text x="195" y="307.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">4</text>
+<polyline points="180,330 200,330" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="206" y="333.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">AEN1#</text>
+<text x="195" y="327.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">3</text>
+<circle cx="196" cy="330" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="180,350 200,350" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="206" y="353.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">RDY2</text>
+<text x="195" y="347.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">6</text>
+<polyline points="180,370 200,370" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="206" y="373.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">AEN2#</text>
+<text x="195" y="367.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">7</text>
+<circle cx="196" cy="370" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="240,130 240,150" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="240" y="163.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="middle">X1</text>
+<text x="245" y="146.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">17</text>
+<polyline points="290,130 290,150" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="290" y="163.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="middle">X2</text>
+<text x="295" y="146.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">16</text>
+<polyline points="350,180 330,180" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="324" y="183.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">RESET</text>
+<text x="335" y="177.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">10</text>
+<polyline points="350,210 330,210" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="324" y="213.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">CLK</text>
+<text x="335" y="207.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">8</text>
+<polyline points="350,230 330,230" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="324" y="233.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">PCLK</text>
+<text x="335" y="227.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">2</text>
+<polyline points="350,250 330,250" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="324" y="253.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">OSC</text>
+<text x="335" y="247.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">12</text>
+<polyline points="350,310 330,310" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="324" y="313.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">READY</text>
+<text x="335" y="307.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">5</text>
+<polyline points="230,410 230,390" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="235" y="402.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">18</text>
+<polyline points="290,410 290,390" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="295" y="402.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">9</text>
+<text x="265" y="266.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">U2</text>
+<text x="265" y="281.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">8284A</text>
+<rect x="500" y="90" width="180" height="390" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="480,120 500,120" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="123.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">CLK</text>
+<text x="495" y="117.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">19</text>
+<polyline points="480,140 500,140" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="143.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">RESET</text>
+<text x="495" y="137.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">21</text>
+<polyline points="480,160 500,160" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="163.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">READY</text>
+<text x="495" y="157.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">22</text>
+<polyline points="480,190 500,190" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="193.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">MN/MX#</text>
+<text x="495" y="187.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">33</text>
+<polyline points="480,220 500,220" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="223.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">NMI</text>
+<text x="495" y="217.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">17</text>
+<polyline points="480,240 500,240" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="243.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">INTR</text>
+<text x="495" y="237.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">18</text>
+<polyline points="480,260 500,260" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="263.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">TEST#</text>
+<text x="495" y="257.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">23</text>
+<circle cx="496" cy="260" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="480,290 500,290" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="293.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">HOLD</text>
+<text x="495" y="287.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">31</text>
+<polyline points="480,310 500,310" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="313.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">HLDA</text>
+<text x="495" y="307.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">30</text>
+<polyline points="480,330 500,330" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="333.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">INTA#</text>
+<text x="495" y="327.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">24</text>
+<circle cx="496" cy="330" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="480,370 500,370" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="373.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">VCC</text>
+<text x="495" y="367.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">40</text>
+<polyline points="480,390 500,390" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="393.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">GND</text>
+<text x="495" y="387.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">1</text>
+<polyline points="480,410 500,410" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="506" y="413.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">GND</text>
+<text x="495" y="407.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">20</text>
+<polyline points="700,110 680,110" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="113.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD0</text>
+<text x="685" y="107.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">16</text>
+<polyline points="700,120 680,120" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="123.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD1</text>
+<text x="685" y="117.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">15</text>
+<polyline points="700,130 680,130" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="133.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD2</text>
+<text x="685" y="127.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">14</text>
+<polyline points="700,140 680,140" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="143.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD3</text>
+<text x="685" y="137.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">13</text>
+<polyline points="700,150 680,150" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="153.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD4</text>
+<text x="685" y="147.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">12</text>
+<polyline points="700,160 680,160" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="163.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD5</text>
+<text x="685" y="157.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">11</text>
+<polyline points="700,170 680,170" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="173.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD6</text>
+<text x="685" y="167.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">10</text>
+<polyline points="700,180 680,180" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="183.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD7</text>
+<text x="685" y="177.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">9</text>
+<polyline points="700,190 680,190" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="193.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD8</text>
+<text x="685" y="187.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">8</text>
+<polyline points="700,200 680,200" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="203.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD9</text>
+<text x="685" y="197.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">7</text>
+<polyline points="700,210 680,210" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="213.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD10</text>
+<text x="685" y="207.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">6</text>
+<polyline points="700,220 680,220" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="223.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD11</text>
+<text x="685" y="217.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">5</text>
+<polyline points="700,230 680,230" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="233.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD12</text>
+<text x="685" y="227.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">4</text>
+<polyline points="700,240 680,240" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="243.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD13</text>
+<text x="685" y="237.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">3</text>
+<polyline points="700,250 680,250" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="253.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD14</text>
+<text x="685" y="247.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">2</text>
+<polyline points="700,260 680,260" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="263.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">AD15</text>
+<text x="685" y="257.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">39</text>
+<polyline points="700,280 680,280" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="283.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">A16</text>
+<text x="685" y="277.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">38</text>
+<polyline points="700,290 680,290" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="293.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">A17</text>
+<text x="685" y="287.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">37</text>
+<polyline points="700,300 680,300" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="303.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">A18</text>
+<text x="685" y="297.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">36</text>
+<polyline points="700,310 680,310" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="313.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">A19</text>
+<text x="685" y="307.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">35</text>
+<polyline points="700,320 680,320" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="323.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">BHE#</text>
+<text x="685" y="317.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">34</text>
+<circle cx="684" cy="320" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="700,340 680,340" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="343.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">ALE</text>
+<text x="685" y="337.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">25</text>
+<polyline points="700,370 680,370" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="373.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">RD#</text>
+<text x="685" y="367.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">32</text>
+<circle cx="684" cy="370" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="700,390 680,390" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="393.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">WR#</text>
+<text x="685" y="387.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">29</text>
+<circle cx="684" cy="390" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="700,410 680,410" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="413.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">M/IO#</text>
+<text x="685" y="407.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">28</text>
+<polyline points="700,430 680,430" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="433.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">DT/R#</text>
+<text x="685" y="427.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">27</text>
+<polyline points="700,450 680,450" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="674" y="453.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">DEN#</text>
+<text x="685" y="447.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">26</text>
+<circle cx="684" cy="450" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="590" y="105.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">U1</text>
+<text x="590" y="475.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">8086</text>
+<rect x="1100" y="65" width="110" height="160" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,85 1100,85" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="88.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">OC#</text>
+<text x="1095" y="82.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">1</text>
+<circle cx="1096" cy="85" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,105 1100,105" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="108.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">LE</text>
+<text x="1095" y="102.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">11</text>
+<polyline points="1080,135 1100,135" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="138.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D1</text>
+<text x="1095" y="132.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">3</text>
+<polyline points="1080,145 1100,145" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="148.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D2</text>
+<text x="1095" y="142.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">4</text>
+<polyline points="1080,155 1100,155" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="158.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D3</text>
+<text x="1095" y="152.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">7</text>
+<polyline points="1080,165 1100,165" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="168.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D4</text>
+<text x="1095" y="162.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">8</text>
+<polyline points="1080,175 1100,175" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="178.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D5</text>
+<text x="1095" y="172.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">13</text>
+<polyline points="1080,185 1100,185" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="188.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D6</text>
+<text x="1095" y="182.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">14</text>
+<polyline points="1080,195 1100,195" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="198.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D7</text>
+<text x="1095" y="192.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">17</text>
+<polyline points="1080,205 1100,205" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="208.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D8</text>
+<text x="1095" y="202.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">18</text>
+<polyline points="1230,135 1210,135" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="138.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q1</text>
+<text x="1215" y="132.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">2</text>
+<polyline points="1230,145 1210,145" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="148.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q2</text>
+<text x="1215" y="142.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">5</text>
+<polyline points="1230,155 1210,155" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="158.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q3</text>
+<text x="1215" y="152.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">6</text>
+<polyline points="1230,165 1210,165" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="168.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q4</text>
+<text x="1215" y="162.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">9</text>
+<polyline points="1230,175 1210,175" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="178.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q5</text>
+<text x="1215" y="172.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">12</text>
+<polyline points="1230,185 1210,185" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="188.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q6</text>
+<text x="1215" y="182.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">15</text>
+<polyline points="1230,195 1210,195" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="198.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q7</text>
+<text x="1215" y="192.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">16</text>
+<polyline points="1230,205 1210,205" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="208.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q8</text>
+<text x="1215" y="202.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">19</text>
+<text x="1155" y="80.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">U3</text>
+<text x="1155" y="220.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">74LS373</text>
+<rect x="1100" y="245" width="110" height="160" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,265 1100,265" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="268.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">OC#</text>
+<text x="1095" y="262.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">1</text>
+<circle cx="1096" cy="265" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,285 1100,285" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="288.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">LE</text>
+<text x="1095" y="282.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">11</text>
+<polyline points="1080,315 1100,315" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="318.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D1</text>
+<text x="1095" y="312.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">3</text>
+<polyline points="1080,325 1100,325" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="328.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D2</text>
+<text x="1095" y="322.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">4</text>
+<polyline points="1080,335 1100,335" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="338.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D3</text>
+<text x="1095" y="332.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">7</text>
+<polyline points="1080,345 1100,345" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="348.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D4</text>
+<text x="1095" y="342.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">8</text>
+<polyline points="1080,355 1100,355" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="358.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D5</text>
+<text x="1095" y="352.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">13</text>
+<polyline points="1080,365 1100,365" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="368.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D6</text>
+<text x="1095" y="362.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">14</text>
+<polyline points="1080,375 1100,375" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="378.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D7</text>
+<text x="1095" y="372.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">17</text>
+<polyline points="1080,385 1100,385" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="388.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D8</text>
+<text x="1095" y="382.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">18</text>
+<polyline points="1230,315 1210,315" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="318.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q1</text>
+<text x="1215" y="312.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">2</text>
+<polyline points="1230,325 1210,325" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="328.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q2</text>
+<text x="1215" y="322.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">5</text>
+<polyline points="1230,335 1210,335" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="338.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q3</text>
+<text x="1215" y="332.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">6</text>
+<polyline points="1230,345 1210,345" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="348.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q4</text>
+<text x="1215" y="342.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">9</text>
+<polyline points="1230,355 1210,355" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="358.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q5</text>
+<text x="1215" y="352.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">12</text>
+<polyline points="1230,365 1210,365" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="368.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q6</text>
+<text x="1215" y="362.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">15</text>
+<polyline points="1230,375 1210,375" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="378.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q7</text>
+<text x="1215" y="372.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">16</text>
+<polyline points="1230,385 1210,385" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="388.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q8</text>
+<text x="1215" y="382.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">19</text>
+<text x="1155" y="260.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">U4</text>
+<text x="1155" y="400.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">74LS373</text>
+<rect x="1100" y="425" width="110" height="160" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,445 1100,445" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="448.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">OC#</text>
+<text x="1095" y="442.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">1</text>
+<circle cx="1096" cy="445" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,465 1100,465" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="468.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">LE</text>
+<text x="1095" y="462.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">11</text>
+<polyline points="1080,495 1100,495" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="498.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D1</text>
+<text x="1095" y="492.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">3</text>
+<polyline points="1080,505 1100,505" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="508.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D2</text>
+<text x="1095" y="502.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">4</text>
+<polyline points="1080,515 1100,515" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="518.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D3</text>
+<text x="1095" y="512.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">7</text>
+<polyline points="1080,525 1100,525" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="528.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D4</text>
+<text x="1095" y="522.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">8</text>
+<polyline points="1080,535 1100,535" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="538.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D5</text>
+<text x="1095" y="532.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">13</text>
+<polyline points="1080,545 1100,545" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="548.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D6</text>
+<text x="1095" y="542.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">14</text>
+<polyline points="1080,555 1100,555" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="558.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D7</text>
+<text x="1095" y="552.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">17</text>
+<polyline points="1080,565 1100,565" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="568.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">D8</text>
+<text x="1095" y="562.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">18</text>
+<polyline points="1230,495 1210,495" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="498.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q1</text>
+<text x="1215" y="492.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">2</text>
+<polyline points="1230,505 1210,505" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="508.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q2</text>
+<text x="1215" y="502.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">5</text>
+<polyline points="1230,515 1210,515" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="518.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q3</text>
+<text x="1215" y="512.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">6</text>
+<polyline points="1230,525 1210,525" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="528.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q4</text>
+<text x="1215" y="522.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">9</text>
+<polyline points="1230,535 1210,535" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="538.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q5</text>
+<text x="1215" y="532.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">12</text>
+<polyline points="1230,545 1210,545" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="548.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q6</text>
+<text x="1215" y="542.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">15</text>
+<polyline points="1230,555 1210,555" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="558.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q7</text>
+<text x="1215" y="552.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">16</text>
+<polyline points="1230,565 1210,565" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="568.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">Q8</text>
+<text x="1215" y="562.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">19</text>
+<text x="1155" y="440.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">U5</text>
+<text x="1155" y="580.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">74LS373</text>
+<rect x="1100" y="605" width="110" height="160" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,625 1100,625" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="628.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">DIR</text>
+<text x="1095" y="622.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">1</text>
+<polyline points="1080,645 1100,645" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="648.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">OE#</text>
+<text x="1095" y="642.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">19</text>
+<circle cx="1096" cy="645" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,675 1100,675" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="678.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A1</text>
+<text x="1095" y="672.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">2</text>
+<polyline points="1080,685 1100,685" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="688.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A2</text>
+<text x="1095" y="682.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">3</text>
+<polyline points="1080,695 1100,695" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="698.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A3</text>
+<text x="1095" y="692.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">4</text>
+<polyline points="1080,705 1100,705" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="708.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A4</text>
+<text x="1095" y="702.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">5</text>
+<polyline points="1080,715 1100,715" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="718.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A5</text>
+<text x="1095" y="712.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">6</text>
+<polyline points="1080,725 1100,725" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="728.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A6</text>
+<text x="1095" y="722.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">7</text>
+<polyline points="1080,735 1100,735" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="738.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A7</text>
+<text x="1095" y="732.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">8</text>
+<polyline points="1080,745 1100,745" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="748.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A8</text>
+<text x="1095" y="742.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">9</text>
+<polyline points="1230,675 1210,675" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="678.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B1</text>
+<text x="1215" y="672.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">18</text>
+<polyline points="1230,685 1210,685" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="688.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B2</text>
+<text x="1215" y="682.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">17</text>
+<polyline points="1230,695 1210,695" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="698.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B3</text>
+<text x="1215" y="692.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">16</text>
+<polyline points="1230,705 1210,705" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="708.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B4</text>
+<text x="1215" y="702.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">15</text>
+<polyline points="1230,715 1210,715" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="718.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B5</text>
+<text x="1215" y="712.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">14</text>
+<polyline points="1230,725 1210,725" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="728.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B6</text>
+<text x="1215" y="722.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">13</text>
+<polyline points="1230,735 1210,735" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="738.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B7</text>
+<text x="1215" y="732.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">12</text>
+<polyline points="1230,745 1210,745" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="748.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B8</text>
+<text x="1215" y="742.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">11</text>
+<text x="1155" y="620.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">U6</text>
+<text x="1155" y="760.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">74LS245</text>
+<rect x="1100" y="785" width="110" height="160" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,805 1100,805" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="808.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">DIR</text>
+<text x="1095" y="802.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">1</text>
+<polyline points="1080,825 1100,825" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="828.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">OE#</text>
+<text x="1095" y="822.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">19</text>
+<circle cx="1096" cy="825" r="4" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="1080,855 1100,855" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="858.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A1</text>
+<text x="1095" y="852.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">2</text>
+<polyline points="1080,865 1100,865" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="868.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A2</text>
+<text x="1095" y="862.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">3</text>
+<polyline points="1080,875 1100,875" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="878.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A3</text>
+<text x="1095" y="872.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">4</text>
+<polyline points="1080,885 1100,885" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="888.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A4</text>
+<text x="1095" y="882.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">5</text>
+<polyline points="1080,895 1100,895" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="898.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A5</text>
+<text x="1095" y="892.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">6</text>
+<polyline points="1080,905 1100,905" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="908.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A6</text>
+<text x="1095" y="902.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">7</text>
+<polyline points="1080,915 1100,915" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="918.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A7</text>
+<text x="1095" y="912.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">8</text>
+<polyline points="1080,925 1100,925" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1106" y="928.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="start">A8</text>
+<text x="1095" y="922.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="end">9</text>
+<polyline points="1230,855 1210,855" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="858.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B1</text>
+<text x="1215" y="852.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">18</text>
+<polyline points="1230,865 1210,865" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="868.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B2</text>
+<text x="1215" y="862.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">17</text>
+<polyline points="1230,875 1210,875" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="878.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B3</text>
+<text x="1215" y="872.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">16</text>
+<polyline points="1230,885 1210,885" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="888.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B4</text>
+<text x="1215" y="882.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">15</text>
+<polyline points="1230,895 1210,895" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="898.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B5</text>
+<text x="1215" y="892.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">14</text>
+<polyline points="1230,905 1210,905" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="908.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B6</text>
+<text x="1215" y="902.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">13</text>
+<polyline points="1230,915 1210,915" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="918.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B7</text>
+<text x="1215" y="912.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">12</text>
+<polyline points="1230,925 1210,925" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="1204" y="928.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#0000FF" text-anchor="end">B8</text>
+<text x="1215" y="922.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">11</text>
+<text x="1155" y="800.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">U7</text>
+<text x="1155" y="940.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">74LS245</text>
+<polyline points="256,59 256,81" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="274,59 274,81" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="260,57 270,57 270,83 260,83 260,57" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="240,70 248,70" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="290,70 282,70" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="167,118 193,118" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="167,123 193,123" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="180,100 180,110" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="180,140 180,130" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="337,118 363,118" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="337,123 363,123" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="350,100 350,110" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="350,140 350,130" fill="none" stroke="#880000" stroke-width="1"/>
+<rect x="93" y="420" width="14" height="40" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="100,400 100,420" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="100,480 100,460" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="147,508 173,508" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="147,513 173,513" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="160,490 160,500" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="160,530 160,520" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="220,480 222,480" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="238,480 240,480" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="220,470 240,470" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="230,470 230,464" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="222,480 222,474" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="238,480 238,474" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="200,480 210,480" fill="none" stroke="#880000" stroke-width="1"/>
+<polyline points="260,480 250,480" fill="none" stroke="#880000" stroke-width="1"/>
+<text x="230" y="460.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">SW1</text>
+<text x="230" y="447.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="middle">RESET</text>
+<polyline points="240,130 240,70" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="290,130 290,70" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="240,100 180,100 180,100" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="180,140 180,160" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="186" y="175.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="middle">GND</text>
+<circle cx="180" cy="160" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="290,100 350,100 350,100" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="350,140 350,160" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="356" y="175.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="middle">GND</text>
+<circle cx="350" cy="160" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="180,180 40,180 40,480 200,480" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="100,400 100,380" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="106" y="373.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="middle">VCC</text>
+<circle cx="100" cy="380" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="100,480 100,480" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="160,480 160,490" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="160,530 160,560" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="166" y="575.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="middle">GND</text>
+<circle cx="160" cy="560" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="260,480 320,480 320,550" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="326" y="565.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="middle">GND</text>
+<circle cx="320" cy="550" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="180,220 160,220" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="154" y="223.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="160" cy="220" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="180,240 160,240" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="154" y="243.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="160" cy="240" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="180,260 160,260" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="154" y="263.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="160" cy="260" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="180,280 160,280" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="154" y="283.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">VCC</text>
+<circle cx="160" cy="280" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="180,310 160,310" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="154" y="313.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">VCC</text>
+<circle cx="160" cy="310" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="180,330 160,330" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="154" y="333.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="160" cy="330" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="180,350 160,350" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="154" y="353.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="160" cy="350" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="180,370 160,370" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="154" y="373.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">VCC</text>
+<circle cx="160" cy="370" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="230,410 230,430" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="236" y="445.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="middle">VCC</text>
+<circle cx="230" cy="430" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="290,410 290,430" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="296" y="445.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="middle">GND</text>
+<circle cx="290" cy="430" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="350,180 360,180 360,140 480,140" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="360,180 360,290" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="366" y="287.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">RESET</text>
+<circle cx="360" cy="290" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="350,210 390,210 390,120 480,120" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="350,310 410,310 410,160 480,160" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="350,230 380,230 380,340" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="386" y="337.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">PCLK</text>
+<circle cx="380" cy="340" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="480,190 460,190" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="454" y="193.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">VCC</text>
+<circle cx="460" cy="190" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="480,220 460,220" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="454" y="223.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="460" cy="220" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="480,240 460,240" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="454" y="243.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="460" cy="240" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="480,260 460,260" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="454" y="263.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="460" cy="260" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="480,290 460,290" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="454" y="293.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="460" cy="290" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="480,370 460,370" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="454" y="373.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">VCC</text>
+<circle cx="460" cy="370" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="480,390 460,390" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="454" y="393.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="460" cy="390" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="480,410 460,410" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="454" y="413.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="460" cy="410" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="700,110 780,110" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="780,110 780,675" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="780,135 1080,135" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="780,675 1080,675" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,120 790,120" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="790,120 790,685" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="790,145 1080,145" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="790,685 1080,685" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,130 800,130" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="800,130 800,695" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="800,155 1080,155" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="800,695 1080,695" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,140 810,140" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="810,140 810,705" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="810,165 1080,165" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="810,705 1080,705" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,150 820,150" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="820,150 820,715" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="820,175 1080,175" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="820,715 1080,715" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,160 830,160" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="830,160 830,725" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="830,185 1080,185" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="830,725 1080,725" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,170 840,170" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="840,170 840,735" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="840,195 1080,195" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="840,735 1080,735" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,180 850,180" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="850,180 850,745" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="850,205 1080,205" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="850,745 1080,745" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,190 860,190" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="860,190 860,855" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="860,315 1080,315" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="860,855 1080,855" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,200 870,200" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="870,200 870,865" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="870,325 1080,325" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="870,865 1080,865" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,210 880,210" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="880,210 880,875" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="880,335 1080,335" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="880,875 1080,875" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,220 890,220" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="890,220 890,885" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="890,345 1080,345" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="890,885 1080,885" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,230 900,230" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="900,230 900,895" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="900,355 1080,355" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="900,895 1080,895" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,240 910,240" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="910,240 910,905" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="910,365 1080,365" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="910,905 1080,905" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,250 920,250" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="920,250 920,915" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="920,375 1080,375" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="920,915 1080,915" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,260 930,260" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="930,260 930,925" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="930,385 1080,385" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="930,925 1080,925" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,280 940,280" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="940,280 940,495" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="940,495 1080,495" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,290 950,290" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="950,290 950,505" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="950,505 1080,505" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,300 960,300" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="960,300 960,515" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="960,515 1080,515" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,310 970,310" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="970,310 970,525" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="970,525 1080,525" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,320 980,320" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="980,320 980,535" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="980,535 1080,535" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1080,545 1040,545" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1080,555 1040,555" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1080,565 1040,565" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1040,545 1040,585" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1046" y="600.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="middle">GND</text>
+<circle cx="1040" cy="585" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="700,340 990,340" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="990,105 990,465" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="990,105 1080,105" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="990,285 1080,285" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="990,465 1080,465" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1080,85 1050,85" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1044" y="82.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="1050" cy="85" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1080,265 1050,265" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1044" y="262.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="1050" cy="265" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1080,445 1050,445" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1044" y="442.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="end">GND</text>
+<circle cx="1050" cy="445" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="700,430 1000,430" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1000,430 1000,805" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1000,625 1080,625" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1000,805 1080,805" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,450 1010,450" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1010,450 1010,825" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1010,645 1080,645" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="1010,825 1080,825" fill="none" stroke="#008800" stroke-width="1"/>
+<polyline points="700,370 750,370" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="756" y="367.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">RD#</text>
+<circle cx="750" cy="370" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="700,390 750,390" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="756" y="387.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">WR#</text>
+<circle cx="750" cy="390" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="700,410 750,410" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="756" y="407.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">M/IO#</text>
+<circle cx="750" cy="410" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,135 1270,135" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="132.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A0</text>
+<circle cx="1270" cy="135" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,315 1270,315" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="312.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A8</text>
+<circle cx="1270" cy="315" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,675 1270,675" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="672.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D0</text>
+<circle cx="1270" cy="675" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,855 1270,855" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="852.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D8</text>
+<circle cx="1270" cy="855" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,145 1270,145" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="142.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A1</text>
+<circle cx="1270" cy="145" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,325 1270,325" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="322.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A9</text>
+<circle cx="1270" cy="325" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,685 1270,685" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="682.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D1</text>
+<circle cx="1270" cy="685" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,865 1270,865" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="862.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D9</text>
+<circle cx="1270" cy="865" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,155 1270,155" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="152.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A2</text>
+<circle cx="1270" cy="155" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,335 1270,335" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="332.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A10</text>
+<circle cx="1270" cy="335" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,695 1270,695" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="692.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D2</text>
+<circle cx="1270" cy="695" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,875 1270,875" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="872.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D10</text>
+<circle cx="1270" cy="875" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,165 1270,165" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="162.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A3</text>
+<circle cx="1270" cy="165" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,345 1270,345" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="342.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A11</text>
+<circle cx="1270" cy="345" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,705 1270,705" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="702.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D3</text>
+<circle cx="1270" cy="705" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,885 1270,885" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="882.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D11</text>
+<circle cx="1270" cy="885" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,175 1270,175" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="172.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A4</text>
+<circle cx="1270" cy="175" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,355 1270,355" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="352.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A12</text>
+<circle cx="1270" cy="355" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,715 1270,715" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="712.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D4</text>
+<circle cx="1270" cy="715" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,895 1270,895" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="892.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D12</text>
+<circle cx="1270" cy="895" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,185 1270,185" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="182.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A5</text>
+<circle cx="1270" cy="185" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,365 1270,365" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="362.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A13</text>
+<circle cx="1270" cy="365" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,725 1270,725" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="722.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D5</text>
+<circle cx="1270" cy="725" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,905 1270,905" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="902.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D13</text>
+<circle cx="1270" cy="905" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,195 1270,195" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="192.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A6</text>
+<circle cx="1270" cy="195" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,375 1270,375" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="372.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A14</text>
+<circle cx="1270" cy="375" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,735 1270,735" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="732.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D6</text>
+<circle cx="1270" cy="735" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,915 1270,915" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="912.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D14</text>
+<circle cx="1270" cy="915" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,205 1270,205" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="202.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A7</text>
+<circle cx="1270" cy="205" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,385 1270,385" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="382.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A15</text>
+<circle cx="1270" cy="385" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,745 1270,745" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="742.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D7</text>
+<circle cx="1270" cy="745" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,925 1270,925" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="922.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">D15</text>
+<circle cx="1270" cy="925" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,495 1270,495" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="492.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A16</text>
+<circle cx="1270" cy="495" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,505 1270,505" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="502.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A17</text>
+<circle cx="1270" cy="505" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,515 1270,515" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="512.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A18</text>
+<circle cx="1270" cy="515" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,525 1270,525" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="522.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">A19</text>
+<circle cx="1270" cy="525" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<polyline points="1230,535 1270,535" fill="none" stroke="#008800" stroke-width="1"/>
+<text x="1276" y="532.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000080" text-anchor="start">BHE#</text>
+<circle cx="1270" cy="535" r="1.6" fill="#000080" stroke="#000080" stroke-width="1"/>
+<text x="472" y="312.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#808080" text-anchor="end">NC</text>
+<text x="472" y="332.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#808080" text-anchor="end">NC</text>
+<text x="358" y="252.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#808080" text-anchor="start">NC</text>
+<text x="1238" y="547.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#808080" text-anchor="start">NC</text>
+<text x="1238" y="557.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#808080" text-anchor="start">NC</text>
+<text x="1238" y="567.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#808080" text-anchor="start">NC</text>
+<text x="790" y="54.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="start">MAGISTRALA MULTIPLEXATA AD0-AD15</text>
+<text x="1270" y="49.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="start">MAGISTRALA DE ADRESE</text>
+<text x="1270" y="589.375035" font-family="Arial,Helvetica" font-size="12.5" fill="#000080" text-anchor="start">MAGISTRALA DE DATE</text>
+<text x="60" y="644.86115" font-family="Arial,Helvetica" font-size="13.9" fill="#000000" text-anchor="start">NOTE:</text>
+<text x="60" y="664.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">1. Tact: cuart 15 MHz; 8284A imparte la 3 -&gt; CLK = 5 MHz,</text>
+<text x="60" y="684.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">   PCLK = 2,5 MHz (tactul interfetei seriale).</text>
+<text x="60" y="704.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">2. RESET: grupul R1-C3 mentine RES# in 0 mai mult de 4 perioade</text>
+<text x="60" y="724.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">   CLK dupa alimentare; SW1 = reset manual.</text>
+<text x="60" y="744.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">3. U3-U5 (74LS373) memoreaza A0-A19 si BHE# pe frontul cazator</text>
+<text x="60" y="764.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">   al semnalului ALE (demultiplexarea magistralei AD0-AD15).</text>
+<text x="60" y="784.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">4. U6-U7 (74LS245) separa si amplifica magistrala de date:</text>
+<text x="60" y="804.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">   DT/R# fixeaza sensul, DEN# valideaza transferul.</text>
+<text x="60" y="824.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">5. Mod MINIM (MN/MX# = 1): RD#, WR#, M/IO# sunt date de 8086.</text>
+<text x="60" y="844.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">6. '#' in numele unui semnal = semnal activ pe nivel 0.</text>
+<text x="60" y="864.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">7. Alimentarea circuitelor 74LSxx nu este figurata: VCC = +5 V</text>
+<text x="60" y="884.1319775" font-family="Arial,Helvetica" font-size="11.8" fill="#000000" text-anchor="start">   (pin 20 la DIP-20), GND (pin 10); cate 100 nF de decuplare.</text>
+<rect x="20" y="20" width="1614" height="1129" fill="none" stroke="#000000" stroke-width="1"/>
+<rect x="28" y="28" width="1598" height="1113" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="294.3333333333333,20 294.3333333333333,28" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="294.3333333333333,1141 294.3333333333333,1149" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="560.6666666666666,20 560.6666666666666,28" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="560.6666666666666,1141 560.6666666666666,1149" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="827,20 827,28" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="827,1141 827,1149" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1093.3333333333333,20 1093.3333333333333,28" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1093.3333333333333,1141 1093.3333333333333,1149" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1359.6666666666665,20 1359.6666666666665,28" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1359.6666666666665,1141 1359.6666666666665,1149" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="161.16666666666666" y="27.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">1</text>
+<text x="161.16666666666666" y="1148.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">1</text>
+<text x="427.5" y="27.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">2</text>
+<text x="427.5" y="1148.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">2</text>
+<text x="693.8333333333333" y="27.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">3</text>
+<text x="693.8333333333333" y="1148.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">3</text>
+<text x="960.1666666666666" y="27.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">4</text>
+<text x="960.1666666666666" y="1148.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">4</text>
+<text x="1226.5" y="27.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">5</text>
+<text x="1226.5" y="1148.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">5</text>
+<text x="1492.8333333333333" y="27.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">6</text>
+<text x="1492.8333333333333" y="1148.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">6</text>
+<polyline points="20,306.25 28,306.25" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1626,306.25 1634,306.25" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="20,584.5 28,584.5" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1626,584.5 1634,584.5" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="20,862.75 28,862.75" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1626,862.75 1634,862.75" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="24" y="170.527805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">A</text>
+<text x="1630" y="170.527805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">A</text>
+<text x="24" y="448.777805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">B</text>
+<text x="1630" y="448.777805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">B</text>
+<text x="24" y="727.027805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">C</text>
+<text x="1630" y="727.027805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">C</text>
+<text x="24" y="1005.277805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">D</text>
+<text x="1630" y="1005.277805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="middle">D</text>
+<rect x="1066" y="1041" width="560" height="100" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1066,1075 1626,1075" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1066,1107 1626,1107" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1196,1107 1196,1141" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1366,1107 1366,1141" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1516,1107 1516,1141" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1156,1075 1156,1107" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="1072" y="1056.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="start">UNIVERSITATEA POLITEHNICA</text>
+<text x="1072" y="1069.402805" font-family="Arial,Helvetica" font-size="9.7" fill="#000000" text-anchor="start">PROIECTAREA CU MICROPROCESOARE</text>
+<text x="1366" y="1062.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000000" text-anchor="start">MICROSISTEM CU MICROPROCESORUL 8086</text>
+<text x="1072" y="1087.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">TITLU</text>
+<text x="1166" y="1098.347265" font-family="Arial,Helvetica" font-size="15.3" fill="#000000" text-anchor="start">UNITATEA CENTRALA</text>
+<text x="1072" y="1119.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">DATA</text>
+<text x="1072" y="1135.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000000" text-anchor="start">15.12.2025</text>
+<text x="1202" y="1119.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">AUTOR</text>
+<text x="1202" y="1135.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000000" text-anchor="start">Bolosin Emanuel</text>
+<text x="1372" y="1119.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">GRUPA</text>
+<text x="1372" y="1135.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000000" text-anchor="start">CTI RO III, 1.1 TI</text>
+<text x="1522" y="1119.91669" font-family="Arial,Helvetica" font-size="8.3" fill="#000000" text-anchor="start">PLANSA</text>
+<text x="1522" y="1135.88892" font-family="Arial,Helvetica" font-size="11.1" fill="#000000" text-anchor="start">1 / 5</text>
+<circle cx="360" cy="180" r="2.5" fill="#008800" stroke="#008800" stroke-width="1"/>
+</svg>
